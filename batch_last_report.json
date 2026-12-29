@@ -1,0 +1,28 @@
+[
+  {
+    "project": "long_01_psicologia_respeto_silencioso",
+    "render": {
+      "ok": true,
+      "slug": "long_01_respeto_silencioso",
+      "mp4": "/home/leonardo/ShortsStudio/projects/long_01_psicologia_respeto_silencioso/output/long_01_respeto_silencioso.mp4",
+      "exported_mp4": "/home/leonardo/Vídeos/YouTube-Longs/long_01_respeto_silencioso.mp4",
+      "size_mb": 34.53,
+      "duration_sec": 241.51,
+      "tts_engine": "supertonic",
+      "subtitle_aligner": "proportional_fallback",
+      "word_count": 543,
+      "elapsed_sec": 731.09,
+      "youtube_metadata": "/home/leonardo/ShortsStudio/projects/long_01_psicologia_respeto_silencioso/output/long_01_respeto_silencioso_youtube_upload.json"
+    },
+    "cpu_after_c": 59.0,
+    "upload": {
+      "ok": true,
+      "video_id": "ykbx-CW_irI",
+      "url": "https://youtube.com/shorts/ykbx-CW_irI",
+      "studio_url": "https://studio.youtube.com/video/ykbx-CW_irI/edit",
+      "privacy": "private",
+      "publish_at": null,
+      "pinned_comment_text": "¿Cuál de las 5 reglas psicológicas sientes que necesitas practicar más esta semana (1, 2, 3, 4 o 5)? Te leo abajo 👇"
+    }
+  }
+]
