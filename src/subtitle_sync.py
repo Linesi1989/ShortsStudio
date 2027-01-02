@@ -30,7 +30,7 @@ def _whisper_word_timestamps(wav_path: Path, lang: str = "es") -> list[dict]:
         "import json, sys\n"
         "from faster_whisper import WhisperModel\n"
         "cfg = json.loads(sys.stdin.read())\n"
-        "m = WhisperModel('base', device='cpu', compute_type='int8', download_root=cfg['cache'], cpu_threads=4)\n"
+        "m = WhisperModel('base', device='cpu', compute_type='int8', download_root=cfg['cache'], cpu_threads=4, local_files_only=True)\n"
         "segs, _ = m.transcribe(cfg['wav'], language=cfg['lang'], word_timestamps=True, vad_filter=True)\n"
         "words = []\n"
         "for seg in segs:\n"

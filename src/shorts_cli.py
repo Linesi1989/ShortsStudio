@@ -15,8 +15,11 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 import rattle_qa  # noqa: E402
+import social_uploaders  # noqa: E402
 import subtitle_sync  # noqa: E402
+import tiktok_oauth  # noqa: E402
 import tts_engine  # noqa: E402
+import viral_reverse_engineer  # noqa: E402
 import visual_composer  # noqa: E402
 import youtube_channel  # noqa: E402
 import youtube_uploader  # noqa: E402
@@ -67,11 +70,19 @@ def build_project(project_json: Path) -> dict:
     )
 
     scene_paths = [_resolve_asset(s, proj_dir) for s in spec.get("scenes", [])]
+    motion_cards = None
+    if spec.get("motion_cards"):
+        motion_cards = []
+        for mc in spec["motion_cards"]:
+            item_mc = dict(mc)
+            item_mc["backdrop_path"] = str(_resolve_asset(str(mc["backdrop_path"]), proj_dir))
+            motion_cards.append(item_mc)
     bgm_raw = str(spec.get("bgm") or "").strip()
     bgm_path = _resolve_asset(bgm_raw, proj_dir) if bgm_raw else None
 
     label = "Vídeo largo 1920x1080" if is_long else "Short vertical 1080x1920"
-    print(f"[3/3] Renderizando {label} ({len(scene_paths)} escenas)…", flush=True)
+    mode_lbl = "Kinetic Motion" if motion_cards else "Ken Burns"
+    print(f"[3/3] Renderizando {label} [{mode_lbl}] ({len(motion_cards or scene_paths)} escenas)…", flush=True)
     final_mp4 = out_dir / f"{slug}.mp4"
     comp = visual_composer.compose_short(
         scene_paths,
@@ -84,6 +95,7 @@ def build_project(project_json: Path) -> dict:
         work_dir=build_dir,
         width=width,
         height=height,
+        motion_cards=motion_cards,
     )
 
     yt_meta = {
@@ -108,11 +120,24 @@ def build_project(project_json: Path) -> dict:
         pass
 
     qa = rattle_qa.verify_rendered_video(final_mp4, expected_format="long" if is_long else "short")
+    multi_pack = None
+    if qa.get("ok"):
+        try:
+            multi_pack = social_uploaders.export_multi_platform_pack(final_mp4, yt_meta, slug)
+        except Exception:
+            multi_pack = None
+        # Free temporary intermediate scene clips after QA passes to protect disk space
+        for tmp_vid in build_dir.glob("*.mp4"):
+            try:
+                tmp_vid.unlink()
+            except OSError:
+                pass
     report = {
         "ok": bool(qa.get("ok")),
         "slug": slug,
         "mp4": str(final_mp4),
         "exported_mp4": exported_mp4,
+        "multi_red_dir": str(Path(multi_pack["mp4"]).parent) if multi_pack else "",
         "size_mb": round(final_mp4.stat().st_size / (1024 * 1024), 2),
         "duration_sec": round(tts_meta["duration_sec"] + 0.55, 2),
         "tts_engine": tts_meta["engine"],
@@ -193,9 +218,22 @@ def main(argv: list[str] | None = None) -> int:
     p_d = sub.add_parser("delete", help="Eliminar un video de YouTube por ID")
     p_d.add_argument("video_id")
     sub.add_parser("stats", help="Consultar suscriptores, vistas y estado del canal")
+    sub.add_parser("social-status", help="Ver estado de conectores multi-red (YouTube, FB, IG, TikTok)")
+    sub.add_parser("social-setup", help="Asistente interactivo para conectar Facebook Reels, Instagram, TikTok o Webhook")
+    sub.add_parser("tiktok-auth", help="Autorizar TikTok Content Posting API (OAuth2 + renovación automática)")
+    p_xp = sub.add_parser("crosspost", help="Exportar y publicar un Short en todas las redes configuradas")
+    p_xp.add_argument("project", help="Nombre del proyecto en projects/")
+    p_xp.add_argument("--video-url", default="", help="URL HTTPS pública opcional para Instagram Reels")
     p_qa = sub.add_parser("qa", help="Ejecutar Rattle QA (vídeo, audio dB, fotogramas) sobre un MP4 o proyecto")
     p_qa.add_argument("target", help="Ruta a un .mp4 o nombre de proyecto en projects/")
+    p_rev = sub.add_parser("reverse-engineer", help="Ingeniería inversa cuadro a cuadro de un vídeo viral (URL o MP4)")
+    p_rev.add_argument("source", help="URL (YouTube/Reel/TikTok) o ruta a un .mp4 local")
+    p_rev.add_argument("--name", default="", help="Nombre opcional para guardar el blueprint")
     ns = ap.parse_args(argv)
+    if ns.cmd == "reverse-engineer":
+        bp = viral_reverse_engineer.reverse_engineer_video(ns.source, name=ns.name)
+        print(json.dumps(bp, ensure_ascii=False, indent=2))
+        return 0
     if ns.cmd == "qa":
         cand = Path(ns.target)
         if cand.is_file() and cand.suffix.lower() == ".mp4":
@@ -228,6 +266,28 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if ns.cmd == "stats":
         print(json.dumps(youtube_channel.get_channel_and_videos_stats(), ensure_ascii=False, indent=2))
+        return 0
+    if ns.cmd == "social-status":
+        social_uploaders.init_social_config_template()
+        print(json.dumps(social_uploaders.social_status(), ensure_ascii=False, indent=2))
+        return 0
+    if ns.cmd == "social-setup":
+        print(json.dumps(social_uploaders.interactive_social_setup(), ensure_ascii=False, indent=2))
+        return 0
+    if ns.cmd == "tiktok-auth":
+        print(json.dumps(tiktok_oauth.interactive_tiktok_auth(), ensure_ascii=False, indent=2))
+        return 0
+    if ns.cmd == "crosspost":
+        pj = _resolve_project(ns.project)
+        spec = json.loads(pj.read_text(encoding="utf-8"))
+        slug = str(spec.get("slug") or pj.parent.name).strip()
+        mp4 = pj.parent / "output" / f"{slug}.mp4"
+        if not mp4.is_file():
+            raise SystemExit(f"Primero renderiza: shorts-studio build {pj.parent.name}")
+        meta_p = pj.parent / "output" / f"{slug}_youtube_upload.json"
+        meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.is_file() else {"title": spec.get("youtube_title", slug)}
+        res = social_uploaders.crosspost_all(mp4, meta, slug, public_video_url=ns.video_url)
+        print(json.dumps(res, ensure_ascii=False, indent=2))
         return 0
     build_project(_resolve_project(ns.project))
     return 0

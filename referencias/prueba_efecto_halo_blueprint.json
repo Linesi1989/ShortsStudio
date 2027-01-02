@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "slug": "prueba_efecto_halo",
+  "source": "/home/leonardo/ShortsStudio/projects/short_10_efecto_halo/output/short_10_efecto_halo.mp4",
+  "analyzed_at": "2026-12-31T00:23:11.313484+00:00",
+  "video": {
+    "duration_sec": 39.6,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "vertical": true
+  },
+  "pacing": {
+    "cut_count": 0,
+    "scene_count": 1,
+    "avg_cut_sec": 39.6,
+    "hook_cuts_first_3s": 0,
+    "cut_timestamps": []
+  },
+  "audio": {
+    "mean_db": -21.8,
+    "max_db": -6.6
+  },
+  "visual": {
+    "avg_luma": 38.3,
+    "dominant_hex": [
+      "#1b1e24",
+      "#27221d",
+      "#383129"
+    ],
+    "recommended_theme": "dark_gold"
+  },
+  "shorts_studio_recipe": {
+    "motion_mode": "kinetic",
+    "motion_theme": "dark_gold",
+    "words_per_chunk": 3,
+    "speed": 1.08,
+    "bgm_volume": 0.09,
+    "recommended_scenes": 4
+  }
+}

@@ -4,212 +4,732 @@
   "items": [
     {
       "id": "short_10_efecto_halo",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_01", "kicker": "SESGO COGNITIVO", "headline": "EL EFECTO HALO EN 7 SEGUNDOS", "subline": "Un solo rasgo visible decide cómo juzgan toda tu inteligencia.", "badge": "01 / 03", "accent": [22, 48, 88]},
-        {"backdrop": "s1_03", "kicker": "PRIMERA IMPRESIÓN", "headline": "POSTURA, VOZ Y CALMA", "subline": "Antes de que termines tu primera frase, el cerebro del otro ya votó.", "badge": "02 / 03", "accent": [68, 44, 18]},
-        {"backdrop": "s4_03", "kicker": "VENTAJA ÉTICA", "headline": "CONTROLA LOS PRIMEROS 10 SEGUNDOS", "subline": "Saluda despacio, mira a los ojos y elimina movimientos nerviosos.", "badge": "03 / 03", "accent": [18, 56, 72]}
+        {
+          "backdrop": "s1_01",
+          "kicker": "SESGO COGNITIVO",
+          "headline": "EL EFECTO HALO EN 7 SEGUNDOS",
+          "subline": "Un solo rasgo visible decide cómo juzgan toda tu inteligencia.",
+          "badge": "01 / 03",
+          "accent": [
+            22,
+            48,
+            88
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "PRIMERA IMPRESIÓN",
+          "headline": "POSTURA, VOZ Y CALMA",
+          "subline": "Antes de que termines tu primera frase, el cerebro del otro ya votó.",
+          "badge": "02 / 03",
+          "accent": [
+            68,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "VENTAJA ÉTICA",
+          "headline": "CONTROLA LOS PRIMEROS 10 SEGUNDOS",
+          "subline": "Saluda despacio, mira a los ojos y elimina movimientos nerviosos.",
+          "badge": "03 / 03",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        }
       ],
       "script": "¿Sabías que en los primeros siete segundos de conocerte el cerebro de los demás ya decidió si eres confiable o no? En psicología esto se llama el efecto halo. Cuando una persona percibe un solo rasgo positivo claro, como calma al hablar o postura firme, su mente asume automáticamente que también eres más inteligente y competente. Lo opuesto también ocurre si entras apurado o mirando al suelo. No necesitas fingir nada: solo cuida tus primeros diez segundos. Respira, endereza los hombros y saluda sin prisa. ¿Qué detallas tú primero al conocer a alguien? Cuéntame abajo.",
       "youtube_title": "El Efecto Halo: Cómo te juzgan en 7 segundos (y cómo usarlo a favor) 🧠 #Shorts",
       "youtube_description": "Cómo actúa el Efecto Halo en psicología social durante los primeros segundos de una entrevista o reunión.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #efectohalo #primerasImpresiones #comunicacion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#comunicacion", "#liderazgo"],
-      "pinned_comment": "¿En qué es lo primero que te fijas tú cuando conoces a alguien por primera vez? 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#comunicacion",
+        "#liderazgo"
+      ],
+      "pinned_comment": "¿En qué es lo primero que te fijas tú cuando conoces a alguien por primera vez? 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "published_date": "2026-12-30",
+      "publish_at": "2026-12-30T11:00:00Z",
+      "video_id": "9VCwdyRY0nk",
+      "studio_url": "https://studio.youtube.com/video/9VCwdyRY0nk/edit"
     },
     {
       "id": "short_11_tecnica_espejo",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_victory.mp3",
-      "bgm_volume": 0.08,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s4_02", "kicker": "NEGOCIACIÓN DEL FBI", "headline": "LA TÉCNICA DEL ESPEJO VERBAL", "subline": "Repite las últimas tres palabras con tono curioso y guarda silencio.", "badge": "01 / 03", "accent": [24, 46, 82]},
-        {"backdrop": "s1_02", "kicker": "PSICOLOGÍA DE CONEXIÓN", "headline": "ACTIVA CONFIANZA INCONSCIENTE", "subline": "El cerebro humano baja la guardia cuando escucha sus propias palabras.", "badge": "02 / 03", "accent": [72, 46, 16]},
-        {"backdrop": "s1_04", "kicker": "APLICACIÓN PRÁCTICA", "headline": "OBTÉN LA VERDAD SIN PRESIONAR", "subline": "La otra persona amplía su explicación de forma totalmente natural.", "badge": "03 / 03", "accent": [20, 52, 74]}
+        {
+          "backdrop": "s4_02",
+          "kicker": "NEGOCIACIÓN DEL FBI",
+          "headline": "LA TÉCNICA DEL ESPEJO VERBAL",
+          "subline": "Repite las últimas tres palabras con tono curioso y guarda silencio.",
+          "badge": "01 / 03",
+          "accent": [
+            24,
+            46,
+            82
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "PSICOLOGÍA DE CONEXIÓN",
+          "headline": "ACTIVA CONFIANZA INCONSCIENTE",
+          "subline": "El cerebro humano baja la guardia cuando escucha sus propias palabras.",
+          "badge": "02 / 03",
+          "accent": [
+            72,
+            46,
+            16
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "APLICACIÓN PRÁCTICA",
+          "headline": "OBTÉN LA VERDAD SIN PRESIONAR",
+          "subline": "La otra persona amplía su explicación de forma totalmente natural.",
+          "badge": "03 / 03",
+          "accent": [
+            20,
+            52,
+            74
+          ]
+        }
       ],
       "script": "Existe una técnica de negociación usada por psicólogos y negociadores del FBI que hace que casi cualquier persona se abra contigo en segundos. Se llama el espejo verbal. Cuando alguien te diga algo importante o evasivo, simplemente repite las últimas dos o tres palabras clave con un tono calmado de pregunta y quédate en silencio. Por ejemplo, si dicen no creo que funcione ahora, responde con suavidad: ¿no funciona ahora? Su cerebro siente curiosidad y empatía, y te dará la razón real que antes ocultaba. Pruébalo hoy y dime abajo si funcionó.",
       "youtube_title": "La técnica de 3 palabras del FBI para que cualquiera se abra contigo 🎯 #Shorts",
       "youtube_description": "Aprende el espejo verbal (mirroring) de la psicología de negociación para escuchar mejor y descubrir objeciones reales.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #negociacion #comunicacion #persuasion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#negociacion", "#comunicacion"],
-      "pinned_comment": "¿En qué conversación probarías el espejo verbal hoy mismo? Te leo abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#negociacion",
+        "#comunicacion"
+      ],
+      "pinned_comment": "¿En qué conversación probarías el espejo verbal hoy mismo? Te leo abajo 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "published_date": "2026-12-30",
+      "publish_at": "2026-12-30T16:00:00Z",
+      "video_id": "wCsji86k8_g",
+      "studio_url": "https://studio.youtube.com/video/wCsji86k8_g/edit"
     },
     {
       "id": "short_12_efecto_zeigarnik",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_nocturno.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s4_01", "kicker": "MENTE SATURADA", "headline": "POR QUÉ NO PUEDES DEJAR DE PENSAR", "subline": "Tu cerebro odia los bucles abiertos mucho más que el esfuerzo real.", "badge": "01 / 03", "accent": [26, 38, 78]},
-        {"backdrop": "s1_02", "kicker": "EFECTO ZEIGARNIK", "headline": "TAREAS INCOMPLETAS ROBAN ENERGÍA", "subline": "Cada pendiente sin plan consume memoria mental todo el día.", "badge": "02 / 03", "accent": [74, 48, 16]},
-        {"backdrop": "s4_03", "kicker": "ALIVIO EN 2 MINUTOS", "headline": "ESCRIBE EL SIGUIENTE PASO CONCRETO", "subline": "Al anotar cuándo lo harás, el cerebro apaga la alarma interna.", "badge": "03 / 03", "accent": [20, 56, 70]}
+        {
+          "backdrop": "s4_01",
+          "kicker": "MENTE SATURADA",
+          "headline": "POR QUÉ NO PUEDES DEJAR DE PENSAR",
+          "subline": "Tu cerebro odia los bucles abiertos mucho más que el esfuerzo real.",
+          "badge": "01 / 03",
+          "accent": [
+            26,
+            38,
+            78
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "EFECTO ZEIGARNIK",
+          "headline": "TAREAS INCOMPLETAS ROBAN ENERGÍA",
+          "subline": "Cada pendiente sin plan consume memoria mental todo el día.",
+          "badge": "02 / 03",
+          "accent": [
+            74,
+            48,
+            16
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "ALIVIO EN 2 MINUTOS",
+          "headline": "ESCRIBE EL SIGUIENTE PASO CONCRETO",
+          "subline": "Al anotar cuándo lo harás, el cerebro apaga la alarma interna.",
+          "badge": "03 / 03",
+          "accent": [
+            20,
+            56,
+            70
+          ]
+        }
       ],
       "script": "¿Por qué a las tres de la mañana tu mente no deja de repetirte esa tarea que dejaste a medias? En psicología se llama el efecto Zeigarnik. Tu cerebro recuerda mucho mejor los asuntos incompletos que los terminados, manteniéndolos como pestañas abiertas que drenan tu paz mental. La solución no es terminarlo todo esta noche. Estudios demuestran que basta escribir en un papel cuál es el siguiente paso concreto y a qué hora lo harás mañana. En cuanto tu mente ve un plan cerrado, apaga la alerta. ¿Qué pensamiento te quita el sueño últimamente?",
       "youtube_title": "Efecto Zeigarnik: Por qué tu mente no te deja dormir (y cómo apagarlo) 🌙 #Shorts",
       "youtube_description": "Descubre cómo el Efecto Zeigarnik genera sobrecarga mental y la técnica de 2 minutos para liberar tu cabeza.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #ansiedad #productividad #saludmental #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#ansiedad", "#productividad"],
-      "pinned_comment": "¿Qué tarea abierta llevas cargando en la cabeza esta semana? Escríbela abajo para soltarla 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#ansiedad",
+        "#productividad"
+      ],
+      "pinned_comment": "¿Qué tarea abierta llevas cargando en la cabeza esta semana? Escríbela abajo para soltarla 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_nocturno",
+      "published_date": "2026-12-30",
+      "publish_at": "2026-12-30T20:00:00Z",
+      "video_id": "jU7kK09Xl9w",
+      "studio_url": "https://studio.youtube.com/video/jU7kK09Xl9w/edit"
     },
     {
       "id": "short_13_paradoja_eleccion",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_reflexion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_04", "kicker": "FATIGA DE DECISIÓN", "headline": "DEMASIADAS OPCIONES TE PARALIZAN", "subline": "Tener 20 caminos no te hace más libre: dispara el arrepentimiento.", "badge": "01 / 03", "accent": [22, 44, 82]},
-        {"backdrop": "s4_02", "kicker": "PARADOJA DE LA ELECCIÓN", "headline": "MENOS OPCIONES, MÁS FELICIDAD", "subline": "Quienes limitan sus alternativas deciden rápido y disfrutan más.", "badge": "02 / 03", "accent": [66, 42, 18]},
-        {"backdrop": "s4_03", "kicker": "REGLA DE 3", "headline": "FILTRA SIEMPRE A SOLO 3 OPCIONES", "subline": "Decide con claridad y cierra la puerta mental a lo descartado.", "badge": "03 / 03", "accent": [18, 54, 72]}
+        {
+          "backdrop": "s1_04",
+          "kicker": "FATIGA DE DECISIÓN",
+          "headline": "DEMASIADAS OPCIONES TE PARALIZAN",
+          "subline": "Tener 20 caminos no te hace más libre: dispara el arrepentimiento.",
+          "badge": "01 / 03",
+          "accent": [
+            22,
+            44,
+            82
+          ]
+        },
+        {
+          "backdrop": "s4_02",
+          "kicker": "PARADOJA DE LA ELECCIÓN",
+          "headline": "MENOS OPCIONES, MÁS FELICIDAD",
+          "subline": "Quienes limitan sus alternativas deciden rápido y disfrutan más.",
+          "badge": "02 / 03",
+          "accent": [
+            66,
+            42,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "REGLA DE 3",
+          "headline": "FILTRA SIEMPRE A SOLO 3 OPCIONES",
+          "subline": "Decide con claridad y cierra la puerta mental a lo descartado.",
+          "badge": "03 / 03",
+          "accent": [
+            18,
+            54,
+            72
+          ]
+        }
       ],
       "script": "¿Alguna vez pasaste cuarenta minutos eligiendo una película y al final cerraste la pantalla sin ver nada? Eso es la paradoja de la elección. Creemos que tener más opciones nos hará más felices, pero en psicología está demostrado que el exceso de alternativas satura la corteza prefrontal, dispara la duda y nos hace sentir que siempre nos perdimos algo mejor. Aplica la regla de tres: ante cualquier decisión importante, reduce primero tus alternativas a solo tres opciones reales, elige una y comprométete sin mirar atrás. ¿En qué área de tu vida tienes demasiadas opciones abiertas?",
       "youtube_title": "La Paradoja de la Elección: Por qué tener más opciones te paraliza 🧠 #Shorts",
       "youtube_description": "Cómo vencer la parálisis por análisis usando la regla psicológica de 3 opciones.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #decisiones #claridadmental #desarrollopersonal #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#decisiones", "#claridadmental"],
-      "pinned_comment": "¿Te pasa más con series, compras o decisiones de vida? Cuéntame abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#decisiones",
+        "#claridadmental"
+      ],
+      "pinned_comment": "¿Te pasa más con series, compras o decisiones de vida? Cuéntame abajo 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_reflexion",
+      "published_date": "2026-12-31",
+      "publish_at": "2026-12-31T11:00:00Z",
+      "video_id": "KJJrN6_nhpU",
+      "studio_url": "https://studio.youtube.com/video/KJJrN6_nhpU/edit"
     },
     {
       "id": "short_14_falacia_costo_hundido",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_01", "kicker": "TRAMPA MENTAL", "headline": "EL COSTO HUNDIDO", "subline": "Seguir sufriendo hoy solo por lo que invertiste ayer.", "badge": "01 / 03", "accent": [58, 30, 30]},
-        {"backdrop": "s1_02", "kicker": "SESGO EMOCIONAL", "headline": "EL PASADO YA NO VUELVE", "subline": "Quedarte más tiempo no recupera años ni dinero perdidos.", "badge": "02 / 03", "accent": [70, 44, 18]},
-        {"backdrop": "s1_04", "kicker": "PREGUNTA LIBERADORA", "headline": "¿EMPEZARÍAS ESTO HOY DESDE CERO?", "subline": "Si la respuesta es no, tienes tu decisión frente a ti.", "badge": "03 / 03", "accent": [20, 52, 76]}
+        {
+          "backdrop": "s1_01",
+          "kicker": "TRAMPA MENTAL",
+          "headline": "EL COSTO HUNDIDO",
+          "subline": "Seguir sufriendo hoy solo por lo que invertiste ayer.",
+          "badge": "01 / 03",
+          "accent": [
+            58,
+            30,
+            30
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "SESGO EMOCIONAL",
+          "headline": "EL PASADO YA NO VUELVE",
+          "subline": "Quedarte más tiempo no recupera años ni dinero perdidos.",
+          "badge": "02 / 03",
+          "accent": [
+            70,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "PREGUNTA LIBERADORA",
+          "headline": "¿EMPEZARÍAS ESTO HOY DESDE CERO?",
+          "subline": "Si la respuesta es no, tienes tu decisión frente a ti.",
+          "badge": "03 / 03",
+          "accent": [
+            20,
+            52,
+            76
+          ]
+        }
       ],
       "script": "¿Por qué tantas personas permanecen años en un trabajo que odian o en una relación que ya murió? Por la falacia del costo hundido. Tu cerebro detesta aceptar una pérdida, así que te convence de seguir invirtiendo tiempo, energía y paz mental solo para no sentir que desperdiciaste lo anterior. Pero el tiempo pasado ya se gastó elijas lo que elijas. Hazte esta única pregunta honesta: si hoy empezara desde cero sin haber invertido nada, ¿volvería a elegir esto? Si la respuesta es no, soltar no es fracasar: es salvarte. ¿Te resonó?",
       "youtube_title": "La trampa del Costo Hundido: Por qué no sueltas lo que ya te hace daño ⚠️ #Shorts",
       "youtube_description": "Aprende a identificar la falacia del costo hundido y la pregunta exacta para tomar decisiones valientes.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #limites #decisiones #crecimientopersonal #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#limites", "#crecimientopersonal"],
-      "pinned_comment": "Guarda esta pregunta: '¿Volvería a elegir esto hoy desde cero?' ¿Qué respuesta te salió? 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#limites",
+        "#crecimientopersonal"
+      ],
+      "pinned_comment": "Guarda esta pregunta: '¿Volvería a elegir esto hoy desde cero?' ¿Qué respuesta te salió? 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "published_date": "2026-12-31",
+      "publish_at": "2026-12-31T16:00:00Z",
+      "video_id": "KGEMlPHdJ9E",
+      "studio_url": "https://studio.youtube.com/video/KGEMlPHdJ9E/edit"
     },
     {
       "id": "short_15_poder_nombre_propio",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_victory.mp3",
-      "bgm_volume": 0.08,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_03", "kicker": "NEUROPSICOLOGÍA SOCIAL", "headline": "EL SONIDO MÁS PODEROSO", "subline": "Escuchar tu propio nombre activa regiones únicas de atención cerebral.", "badge": "01 / 03", "accent": [22, 48, 86]},
-        {"backdrop": "s4_02", "kicker": "CONEXIÓN REAL", "headline": "ÚSALO AL INICIO Y AL CERRAR", "subline": "Demasiado suena a vendedor; en el momento justo genera cercanía.", "badge": "02 / 03", "accent": [68, 46, 18]},
-        {"backdrop": "s4_03", "kicker": "CARISMA NATURAL", "headline": "HAZ SENTIR VISTO AL OTRO", "subline": "Recordar nombres demuestra respeto genuino e inteligencia social.", "badge": "03 / 03", "accent": [18, 54, 72]}
+        {
+          "backdrop": "s1_03",
+          "kicker": "NEUROPSICOLOGÍA SOCIAL",
+          "headline": "EL SONIDO MÁS PODEROSO",
+          "subline": "Escuchar tu propio nombre activa regiones únicas de atención cerebral.",
+          "badge": "01 / 03",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        },
+        {
+          "backdrop": "s4_02",
+          "kicker": "CONEXIÓN REAL",
+          "headline": "ÚSALO AL INICIO Y AL CERRAR",
+          "subline": "Demasiado suena a vendedor; en el momento justo genera cercanía.",
+          "badge": "02 / 03",
+          "accent": [
+            68,
+            46,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "CARISMA NATURAL",
+          "headline": "HAZ SENTIR VISTO AL OTRO",
+          "subline": "Recordar nombres demuestra respeto genuino e inteligencia social.",
+          "badge": "03 / 03",
+          "accent": [
+            18,
+            54,
+            72
+          ]
+        }
       ],
       "script": "La neurociencia descubrió algo fascinante: incluso cuando estás rodeado de ruido en una sala llena, tu cerebro detecta al instante una sola palabra entre miles, tu propio nombre. Usarlo con naturalidad en una conversación activa de inmediato circuitos de identidad y atención. Pero cuidado: repetirlo en cada frase suena falso y manipulador. La regla de oro es usarlo solo dos veces: al saludar con una sonrisa sincera y al despedirte o agradecer algo específico. Haz que las personas se sientan vistas, y jamás te olvidarán. ¿Te cuesta recordar nombres? Dímelo abajo.",
       "youtube_title": "El truco psicológico del nombre propio (cómo generar carisma sin fingir) ✨ #Shorts",
       "youtube_description": "Por qué el efecto cóctel y el nombre propio transforman la forma en que conectas con otras personas.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #carisma #habilidadessociales #comunicacion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#carisma", "#habilidadessociales"],
-      "pinned_comment": "¿Eres bueno recordando nombres o se te olvidan a los 5 segundos? 😅 Cuéntame abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#carisma",
+        "#habilidadessociales"
+      ],
+      "pinned_comment": "¿Eres bueno recordando nombres o se te olvidan a los 5 segundos? 😅 Cuéntame abajo 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "published_date": "2026-12-31",
+      "publish_at": "2026-12-31T20:00:00Z",
+      "video_id": "EWzmYFsrpKc",
+      "studio_url": "https://studio.youtube.com/video/EWzmYFsrpKc/edit"
     },
     {
       "id": "short_16_reencuadre_estres",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_victory.mp3",
-      "bgm_volume": 0.08,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_reflexion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s4_01", "kicker": "PSICOLOGÍA DEL RENDIMIENTO", "headline": "NO TE DIGAS 'CÁLMATE'", "subline": "Intentar forzar calma cuando el pulso está alto casi siempre falla.", "badge": "01 / 03", "accent": [58, 32, 26]},
-        {"backdrop": "s1_02", "kicker": "REENCUADRE EMOCIONAL", "headline": "DI EN VOZ ALTA: ESTOY LISTO", "subline": "Ansiedad y entusiasmo comparten exactamente la misma energía física.", "badge": "02 / 03", "accent": [72, 48, 16]},
-        {"backdrop": "s4_03", "kicker": "ESTUDIO DE HARVARD", "headline": "CAMBIA LA ETIQUETA, CAMBIA TU VOZ", "subline": "Convertir amenaza en reto mejora tu claridad bajo presión.", "badge": "03 / 03", "accent": [20, 56, 70]}
+        {
+          "backdrop": "s4_01",
+          "kicker": "PSICOLOGÍA DEL RENDIMIENTO",
+          "headline": "NO TE DIGAS 'CÁLMATE'",
+          "subline": "Intentar forzar calma cuando el pulso está alto casi siempre falla.",
+          "badge": "01 / 03",
+          "accent": [
+            58,
+            32,
+            26
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "REENCUADRE EMOCIONAL",
+          "headline": "DI EN VOZ ALTA: ESTOY LISTO",
+          "subline": "Ansiedad y entusiasmo comparten exactamente la misma energía física.",
+          "badge": "02 / 03",
+          "accent": [
+            72,
+            48,
+            16
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "ESTUDIO DE HARVARD",
+          "headline": "CAMBIA LA ETIQUETA, CAMBIA TU VOZ",
+          "subline": "Convertir amenaza en reto mejora tu claridad bajo presión.",
+          "badge": "03 / 03",
+          "accent": [
+            20,
+            56,
+            70
+          ]
+        }
       ],
       "script": "Justo antes de una entrevista o exposición importante, decirte cálmate es uno de los peores consejos que puedes darte. Un famoso estudio de Harvard demostró por qué: la ansiedad y el entusiasmo tienen casi la misma activación física, corazón rápido y adrenalina alta. Intentar bajar de cien a cero en segundos fracasa. En cambio, si te dices en voz alta estoy entusiasmado por este reto, tu cerebro reinterpreta esa misma energía como combustible en lugar de amenaza. Mismo latido, resultado completamente distinto. ¿Qué reto importante tienes pronto? Escríbelo abajo.",
       "youtube_title": "El truco de Harvard para vencer los nervios en 10 segundos (NO digas 'cálmate') 🧠 #Shorts",
       "youtube_description": "Cómo funciona el reencuadre de la ansiedad (anxiety reappraisal) estudiado en Harvard para rendir mejor bajo presión.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #ansiedad #entrevistas #oratoria #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#ansiedad", "#oratoria"],
-      "pinned_comment": "La próxima vez prueba decir 'estoy entusiasmado' en vez de 'cálmate'. ¿En qué situación lo usarías? 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#ansiedad",
+        "#oratoria"
+      ],
+      "pinned_comment": "La próxima vez prueba decir 'estoy entusiasmado' en vez de 'cálmate'. ¿En qué situación lo usarías? 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_reflexion",
+      "published_date": "2026-12-31",
+      "publish_at": "2027-01-01T11:00:00Z",
+      "video_id": "3XAdmRYGwMs",
+      "studio_url": "https://studio.youtube.com/video/3XAdmRYGwMs/edit"
     },
     {
       "id": "short_17_regla_2_minutos",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_victory.mp3",
-      "bgm_volume": 0.08,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s4_01", "kicker": "ARQUITECTURA DE HÁBITOS", "headline": "TU META ES DEMASIADO GRANDE", "subline": "Cuando una tarea intimida, el cerebro elige el móvil al instante.", "badge": "01 / 03", "accent": [24, 44, 82]},
-        {"backdrop": "s1_02", "kicker": "REGLA DE LOS 2 MINUTOS", "headline": "HAZLO TAN FÁCIL QUE NO DUDES", "subline": "Leer una página, abrir el documento o ponerte las zapatillas.", "badge": "02 / 03", "accent": [72, 48, 16]},
-        {"backdrop": "s1_04", "kicker": "INERCIA PSICOLÓGICA", "headline": "LO DIFÍCIL ES SOLO CRUZAR LA PUERTA", "subline": "Una vez dentro, tu cerebro suele querer seguir avanzando.", "badge": "03 / 03", "accent": [18, 56, 72]}
+        {
+          "backdrop": "s4_01",
+          "kicker": "ARQUITECTURA DE HÁBITOS",
+          "headline": "TU META ES DEMASIADO GRANDE",
+          "subline": "Cuando una tarea intimida, el cerebro elige el móvil al instante.",
+          "badge": "01 / 03",
+          "accent": [
+            24,
+            44,
+            82
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "REGLA DE LOS 2 MINUTOS",
+          "headline": "HAZLO TAN FÁCIL QUE NO DUDES",
+          "subline": "Leer una página, abrir el documento o ponerte las zapatillas.",
+          "badge": "02 / 03",
+          "accent": [
+            72,
+            48,
+            16
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "INERCIA PSICOLÓGICA",
+          "headline": "LO DIFÍCIL ES SOLO CRUZAR LA PUERTA",
+          "subline": "Una vez dentro, tu cerebro suele querer seguir avanzando.",
+          "badge": "03 / 03",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        }
       ],
       "script": "Si cada lunes prometes cambiar tu vida y el miércoles ya abandonaste, el problema no es tu fuerza de voluntad: es la fricción inicial. Tu cerebro resiste cualquier hábito que parezca largo o agotador. La solución es la regla de los dos minutos: reduce cualquier hábito nuevo a una versión que dure menos de dos minutos. No digas voy a leer un libro; di voy a leer una página. No digas voy a entrenar una hora; di voy a ponerme las zapatillas. Cruza primero la puerta, y la inercia hará el resto. ¿Qué hábito quieres construir ahora?",
       "youtube_title": "La Regla de los 2 Minutos para crear hábitos sin fuerza de voluntad ⚡ #Shorts",
       "youtube_description": "Cómo vencer la fricción mental y construir disciplina real reduciendo tus hábitos a 2 minutos.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #habitos #disciplina #productividad #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#habitos", "#disciplina"],
-      "pinned_comment": "¿Qué hábito vas a reducir hoy a su versión de 2 minutos? Escríbelo abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#habitos",
+        "#disciplina"
+      ],
+      "pinned_comment": "¿Qué hábito vas a reducir hoy a su versión de 2 minutos? Escríbelo abajo 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "published_date": "2027-01-01",
+      "publish_at": "2027-01-01T11:00:00Z",
+      "video_id": "K0GPFnv36o4",
+      "studio_url": "https://studio.youtube.com/video/K0GPFnv36o4/edit"
     },
     {
       "id": "short_18_efecto_pratfall",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_01", "kicker": "PSICOLOGÍA DEL CARISMA", "headline": "LA PERFECCIÓN GENERA DISTANCIA", "subline": "Quien jamás se equivoca suele despertar sospecha, no cercanía.", "badge": "01 / 03", "accent": [22, 48, 86]},
-        {"backdrop": "s4_02", "kicker": "EFECTO PRATFALL", "headline": "UN PEQUEÑO ERROR TE HUMANIZA", "subline": "Si ya eres competente, reírte de un tropiezo multiplica tu atractivo.", "badge": "02 / 03", "accent": [70, 44, 18]},
-        {"backdrop": "s4_03", "kicker": "SEGURIDAD REAL", "headline": "ADMITE EL FALLO SIN DRAMAS", "subline": "La calma al corregir un error demuestra más poder que la perfección.", "badge": "03 / 03", "accent": [18, 56, 70]}
+        {
+          "backdrop": "s1_01",
+          "kicker": "TRAMPA DEL CARISMA",
+          "headline": "LA PERFECCIÓN ALEJA",
+          "subline": "Quien jamás falla despierta sospecha, no confianza.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s4_02",
+          "kicker": "EFECTO PRATFALL",
+          "headline": "UN ERROR TE HUMANIZA",
+          "subline": "Si ya demuestras nivel, un tropiezo te vuelve magnético.",
+          "badge": "02 / 04",
+          "accent": [
+            70,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "REGLA DE ORO",
+          "headline": "CERO EXCUSAS NERVIOSAS",
+          "subline": "Sonríe, corrige el fallo en 3 palabras y sigue adelante.",
+          "badge": "03 / 04",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "PREGUNTA",
+          "headline": "¿PERFECTO O HUMANO?",
+          "subline": "Responde abajo en 1 palabra.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            56,
+            70
+          ]
+        }
       ],
-      "script": "¿Sabías que cometer un pequeño error puede hacerte caerle mucho mejor a la gente? En psicología social se llama el efecto Pratfall. Las personas que parecen demasiado perfectas suelen generar distancia e incomodidad. En cambio, cuando alguien claramente competente comete un tropiezo menor y reacciona con calma y sentido del humor, su carisma se dispara. La clave está en no esconder el fallo ni dar excusas nerviosas: sonríe, corrígelo y sigue adelante. Nada proyecta más seguridad que poder reírte de ti mismo. ¿Alguna vez un error te ayudó a conectar mejor?",
-      "youtube_title": "Efecto Pratfall: Por qué cometer un error te hace MÁS atractivo y carismático 🧠 #Shorts",
+      "script": "Intentar parecer perfecto hace que la gente desconfíe de ti en segundos. En psicología se llama efecto Pratfall: quien nunca falla genera frialdad y distancia. En cambio, si eres competente y cometes un pequeño tropiezo pero sonríes y lo corriges sin excusas, tu carisma se dispara. La próxima vez que falles en algo menor, no te pongas nervioso ni te justifiques: admítelo en tres palabras y sigue. ¿Te cae mejor alguien perfecto o alguien que se ríe de sus errores?",
+      "youtube_title": "Ser demasiado perfecto te hace caer MAL (Efecto Pratfall) ⚠️ #Shorts",
       "youtube_description": "Descubre el Efecto Pratfall en psicología social y por qué la vulnerabilidad tranquila supera a la perfección rígida.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #carisma #seguridad #comunicacion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#carisma", "#seguridad"],
-      "pinned_comment": "¿Prefieres tratar con alguien impecable pero frío o alguien competente que se ríe de sus fallos? 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#carisma",
+        "#seguridad"
+      ],
+      "pinned_comment": "¿Prefieres alguien impecable pero frío o alguien competente que se ríe de sus fallos? Responde en 1 palabra 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "published_date": "2027-01-02",
+      "publish_at": "2027-01-02T11:00:00Z",
+      "video_id": "Pf9drFf5oRw",
+      "studio_url": "https://studio.youtube.com/video/Pf9drFf5oRw/edit"
     },
     {
       "id": "short_19_preguntas_abiertas",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_03", "kicker": "CONVERSACIÓN INTELIGENTE", "headline": "DEJA DE PREGUNTAR '¿TODO BIEN?'", "subline": "Las preguntas cerradas matan cualquier charla en dos segundos.", "badge": "01 / 03", "accent": [24, 46, 84]},
-        {"backdrop": "s4_02", "kicker": "REGLA DEL CÓMO Y QUÉ", "headline": "PREGUNTA POR HISTORIAS, NO DATOS", "subline": "'¿Qué fue lo mejor de tu semana?' abre puertas al instante.", "badge": "02 / 03", "accent": [68, 46, 18]},
-        {"backdrop": "s1_04", "kicker": "ESCUCHA ACTIVA", "headline": "EL QUE ESCUCHA DIRIGE LA CHARLA", "subline": "Quien hace buenas preguntas recuerda todo y genera admiración.", "badge": "03 / 03", "accent": [18, 54, 74]}
+        {
+          "backdrop": "s1_03",
+          "kicker": "ERROR COMÚN",
+          "headline": "MATA EL '¿TODO BIEN?'",
+          "subline": "Las preguntas cerradas congelan cualquier charla.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s4_02",
+          "kicker": "CAMBIO INMEDIATO",
+          "headline": "PREGUNTA CON QUÉ O CÓMO",
+          "subline": "Saca a la otra persona del piloto automático.",
+          "badge": "02 / 04",
+          "accent": [
+            68,
+            46,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "FRASE EXACTA",
+          "headline": "¿QUÉ FUE LO MEJOR?",
+          "subline": "Pedir una historia activa la dopamina social.",
+          "badge": "03 / 04",
+          "accent": [
+            24,
+            46,
+            84
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "TU TURNO",
+          "headline": "¿TU PREGUNTA FAVORITA?",
+          "subline": "Déjala en comentarios para probarla hoy.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            54,
+            74
+          ]
+        }
       ],
-      "script": "Si tus conversaciones suelen morir en silencios incómodos, fíjate en cómo preguntas. La mayoría usa preguntas cerradas que solo permiten responder sí, no o bien, como ¿qué tal tu día? Prueba cambiar el guion por preguntas que empiecen con qué o cómo enfocadas en experiencias: ¿qué fue lo más interesante que te pasó esta semana? o ¿cómo terminaste dedicándote a eso? Al cerebro humano le encanta contar historias propias, y asociará esa sensación agradable directamente contigo. Guarda este truco para tu próxima conversación y cuéntame cómo te fue.",
-      "youtube_title": "Cómo nunca quedarte sin tema de conversación (truco psicológico) 💬 #Shorts",
+      "script": "Preguntar '¿todo bien?' mata cualquier conversación en menos de tres segundos. Tu cerebro responde en piloto automático 'sí, bien' y llega el silencio incómodo. Cambia el guion hoy por preguntas de historia con qué o cómo: '¿qué fue lo más raro o bueno de tu semana?' Al cerebro le encanta contar anécdotas propias y asocia ese placer directamente contigo. ¿Qué pregunta usas tú para romper el hielo al instante?",
+      "youtube_title": "Deja de preguntar '¿Todo bien?': esta pregunta genera conexión real 🎯 #Shorts",
       "youtube_description": "Aprende a sustituir preguntas cerradas por preguntas abiertas que crean conversaciones fluidas y memorables.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #conversacion #habilidadessociales #comunicacion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#conversacion", "#habilidadessociales"],
-      "pinned_comment": "¿Cuál es tu pregunta favorita para romper el hielo con alguien nuevo? Compártela abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#conversacion",
+        "#habilidadessociales"
+      ],
+      "pinned_comment": "¿Cuál es tu pregunta favorita para romper el hielo? Déjala abajo 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "published_date": "2027-01-02",
+      "publish_at": "2027-01-02T16:00:00Z",
+      "video_id": "p4H9TAE_vv8",
+      "studio_url": "https://studio.youtube.com/video/p4H9TAE_vv8/edit"
     },
     {
       "id": "short_20_efecto_dunning_kruger",
-      "status": "pending",
+      "status": "done",
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_01", "kicker": "SESGO DE COMPETENCIA", "headline": "POR QUÉ GRITAN LOS QUE MENOS SABEN", "subline": "La ignorancia suele venir acompañada de exceso de certeza.", "badge": "01 / 03", "accent": [58, 34, 24]},
-        {"backdrop": "s1_03", "kicker": "EFECTO DUNNING-KRUGER", "headline": "LOS EXPERTOS CONOCEN SUS LÍMITES", "subline": "Cuanto más dominas un tema, más matices y dudas ves.", "badge": "02 / 03", "accent": [22, 48, 86]},
-        {"backdrop": "s1_04", "kicker": "ANTÍDOTO MENTAL", "headline": "CAMBIA CERTEZA POR CURIOSIDAD", "subline": "Preguntar '¿qué puedo estar pasando por alto?' te hace imparable.", "badge": "03 / 03", "accent": [68, 46, 18]}
+        {
+          "backdrop": "s1_01",
+          "kicker": "SESGO PELIGROSO",
+          "headline": "MENOS SABEN, MÁS GRITAN",
+          "subline": "La ignorancia suele disfrazarse de certeza absoluta.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "DUNNING-KRUGER",
+          "headline": "NO VES TUS ERRORES",
+          "subline": "Sin conocimiento real, el cerebro infla tu confianza.",
+          "badge": "02 / 04",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "ANTÍDOTO MENTAL",
+          "headline": "DUDA CON INTELIGENCIA",
+          "subline": "Pregúntate qué dato clave te falta antes de hablar.",
+          "badge": "03 / 04",
+          "accent": [
+            68,
+            46,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "RESPONDE",
+          "headline": "¿CONOCES A ALGUIEN ASÍ?",
+          "subline": "Di SÍ o NO abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            56,
+            70
+          ]
+        }
       ],
-      "script": "¿Has notado que muchas veces la persona que habla con más seguridad absoluta es la que menos domina el tema? En psicología se conoce como el efecto Dunning-Kruger. Cuando sabes muy poco sobre algo, ni siquiera tienes el criterio necesario para notar tus propios errores, lo que infla tu confianza artificialmente. En cambio, los verdaderos expertos conocen la complejidad real y hablan con matices. La próxima vez que te sientas cien por ciento seguro de tener la razón, pregúntate qué dato podrías estar pasando por alto. Esa humildad intelectual te llevará lejísimos.",
-      "youtube_title": "Efecto Dunning-Kruger: Por qué quien menos sabe habla más fuerte 🧠 #Shorts",
+      "script": "Quien habla con cien por ciento de certeza casi siempre es quien menos sabe del tema. Es el efecto Dunning-Kruger: cuando ignoras demasiado, ni siquiera tienes criterio para ver tus propios errores. Los verdaderos expertos ven la complejidad y hablan con matices. Antes de discutir hoy, hazte una sola pregunta: '¿qué dato clave podría estar pasando por alto?' ¿Conoces a alguien que opina de todo sin saber nada?",
+      "youtube_title": "Por qué quien MENOS sabe siempre habla más fuerte (Dunning-Kruger) 🧠 #Shorts",
       "youtube_description": "Entiende el Efecto Dunning-Kruger y cómo proteger tu pensamiento crítico contra el exceso de confianza.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #pensamientocritico #inteligencia #sesgoscognitivos #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#pensamientocritico", "#sesgoscognitivos"],
-      "pinned_comment": "¿Conoces a alguien que siempre opina con 100% de certeza sin saber del tema? 😂 Te leo abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#pensamientocritico",
+        "#sesgoscognitivos"
+      ],
+      "pinned_comment": "¿Conoces a alguien que opina con 100% de certeza sin saber del tema? Responde SÍ o NO 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "published_date": "2027-01-02",
+      "publish_at": "2027-01-02T20:00:00Z",
+      "video_id": "G2OBdYW99y0",
+      "studio_url": "https://studio.youtube.com/video/G2OBdYW99y0/edit"
     },
     {
       "id": "short_21_tono_descendente",
@@ -217,18 +737,70 @@
       "lang": "es",
       "voice": "M2",
       "speed": 1.07,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_victory.mp3",
-      "bgm_volume": 0.08,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_03", "kicker": "PSICOLOGÍA DE LA VOZ", "headline": "EL ERROR QUE RESTA AUTORIDAD", "subline": "Subir el tono al final convierte tus afirmaciones en preguntas.", "badge": "01 / 03", "accent": [22, 46, 84]},
-        {"backdrop": "s1_02", "kicker": "INFLEXIÓN DESCENDENTE", "headline": "CIERRA CADA FRASE HACIA ABAJO", "subline": "El tono descendente comunica certeza, calma y liderazgo natural.", "badge": "02 / 03", "accent": [72, 48, 16]},
-        {"backdrop": "s4_03", "kicker": "ENTRENAMIENTO DIARIO", "headline": "HABLA UN 15% MÁS DESPACIO", "subline": "Quien tiene prisa al hablar inconscientemente pide permiso.", "badge": "03 / 03", "accent": [18, 54, 72]}
+        {
+          "backdrop": "s1_03",
+          "kicker": "VOZ SIN PODER",
+          "headline": "NO PIDAS PERMISO",
+          "subline": "Subir el tono convierte afirmaciones en dudas.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "TRUCO DE 3 SEGUNDOS",
+          "headline": "CIERRA HACIA ABAJO",
+          "subline": "Baja ligeramente la voz en la última palabra.",
+          "badge": "02 / 04",
+          "accent": [
+            72,
+            48,
+            16
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "PAUSA DE LÍDER",
+          "headline": "MEDIA PAUSA AL FINAL",
+          "subline": "Calma y velocidad controlada multiplican tu respeto.",
+          "badge": "03 / 04",
+          "accent": [
+            22,
+            46,
+            84
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "PRUÉBALO YA",
+          "headline": "¿SUBES O BAJAS?",
+          "subline": "Cuéntame abajo cómo suena tu voz.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            54,
+            72
+          ]
+        }
       ],
-      "script": "Puedes tener la mejor idea de la reunión, pero si subes el tono de voz al final de tus frases, inconscientemente suenas como si estuvieras pidiendo permiso. En psicología de la comunicación esto debilita tu credibilidad al instante. Prueba este ajuste de diez segundos: cuando afirmes algo o propongas un precio, baja ligeramente el tono en la última palabra y guarda medio segundo de pausa. Esa inflexión descendente proyecta certeza tranquila sin sonar arrogante. Hablar despacio y cerrar hacia abajo cambia por completo cómo te escuchan. ¿Lo has notado en grandes líderes?",
-      "youtube_title": "El truco de voz de 10 segundos para proyectar autoridad al instante 🎙️ #Shorts",
+      "script": "Si subes el tono al final de tus frases, suenas como si estuvieras pidiendo permiso. Aunque tengas la mejor idea de la sala, ese giro destruye tu autoridad en dos segundos. Haz este ajuste hoy: cuando digas tu precio o tu decisión, baja el tono en la última palabra y guarda medio segundo de silencio. Hablar despacio y cerrar hacia abajo proyecta liderazgo sin gritar. ¿Tu voz suele subir o bajar al terminar una frase?",
+      "youtube_title": "Baja el tono al final: truco de 3 segundos para proyectar autoridad 🎙️ #Shorts",
       "youtube_description": "Cómo la inflexión descendente y el ritmo pausado transforman tu presencia en entrevistas y reuniones.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #oratoria #voz #liderazgo #comunicacion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#oratoria", "#liderazgo"],
-      "pinned_comment": "Haz la prueba diciendo tu nombre con tono hacia arriba vs hacia abajo. ¿Notaste la diferencia? 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#oratoria",
+        "#liderazgo"
+      ],
+      "pinned_comment": "Di tu nombre bajando el tono al final. ¿Notaste el cambio de autoridad? 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion"
     },
     {
       "id": "short_22_regla_reciprocidad",
@@ -236,18 +808,70 @@
       "lang": "es",
       "voice": "M2",
       "speed": 1.08,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s4_02", "kicker": "PSICOLOGÍA DE LA INFLUENCIA", "headline": "DAR PRIMERO SIN COBRAR", "subline": "El principio de reciprocidad es una de las leyes humanas más antiguas.", "badge": "01 / 03", "accent": [24, 48, 84]},
-        {"backdrop": "s1_03", "kicker": "VALOR GENUINO", "headline": "AYUDA EN ALGO PEQUEÑO Y ÚTIL", "subline": "Un recurso, un contacto o un elogio sincero abre puertas cerradas.", "badge": "02 / 03", "accent": [68, 46, 18]},
-        {"backdrop": "s1_04", "kicker": "CONEXIÓN A LARGO PLAZO", "headline": "NO LO HAGAS COMO TRANSACCIÓN", "subline": "La gente detecta el interés falso, pero recuerda siempre la generosidad.", "badge": "03 / 03", "accent": [18, 56, 72]}
+        {
+          "backdrop": "s4_02",
+          "kicker": "ERROR SOCIAL",
+          "headline": "NO PIDAS EN FRÍO",
+          "subline": "Aparecer solo para pedir favores destruye vínculos.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "RECIPROCIDAD",
+          "headline": "DA VALOR PRIMERO",
+          "subline": "El cerebro busca devolver cualquier ayuda genuina.",
+          "badge": "02 / 04",
+          "accent": [
+            68,
+            46,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "ACCIÓN HOY",
+          "headline": "COMPARTE SIN COBRAR",
+          "subline": "Un contacto útil o elogio sincero abre puertas.",
+          "badge": "03 / 04",
+          "accent": [
+            24,
+            48,
+            84
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "TU RESPUESTA",
+          "headline": "¿CONSTRUYES PUENTES?",
+          "subline": "Dime qué gesto recuerdas más abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        }
       ],
-      "script": "La mayoría solo se acerca a los demás cuando necesita pedir un favor, y luego se pregunta por qué le cierran las puertas. En psicología de la influencia, el principio de reciprocidad demuestra que el cerebro humano siente un impulso profundo de devolver el bien recibido. Pero solo funciona cuando es genuino: comparte primero un artículo útil, presenta a dos personas que pueden ayudarse o reconoce un trabajo bien hecho sin pedir nada a cambio. Construye el puente mucho antes de necesitar cruzarlo. ¿Cuándo fue la última vez que ayudaste sin esperar nada?",
-      "youtube_title": "El Principio de Reciprocidad: Cómo abrir puertas antes de pedir nada 🤝 #Shorts",
+      "script": "Si solo escribes a la gente cuando necesitas un favor, ya te cerraron la puerta antes de leerte. El principio de reciprocidad demuestra que el cerebro siente un impulso automático de devolver valor recibido primero. Aplica esto esta semana: manda un recurso útil, conecta a dos personas o elogia un trabajo real sin pedir nada a cambio. Construye el puente meses antes de necesitar cruzarlo. ¿Das valor primero o solo escribes cuando necesitas algo?",
+      "youtube_title": "Por qué te cierran las puertas cuando pides ayuda (Reciprocidad) 🤝 #Shorts",
       "youtube_description": "Cómo aplicar la reciprocidad ética de la psicología social para construir relaciones sólidas.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #influencia #networking #liderazgo #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#influencia", "#liderazgo"],
-      "pinned_comment": "¿Qué gesto pequeño de generosidad te ha marcado más en tu vida? Te leo abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#influencia",
+        "#liderazgo"
+      ],
+      "pinned_comment": "¿Qué gesto pequeño de generosidad te ha marcado más? Te leo abajo 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion"
     },
     {
       "id": "short_23_silencio_negociacion",
@@ -255,18 +879,777 @@
       "lang": "es",
       "voice": "M2",
       "speed": 1.07,
-      "bgm": "/home/leonardo/.local/share/leoos/leomyth_web/assets/audio/bgm_story.mp3",
-      "bgm_volume": 0.09,
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
       "cards": [
-        {"backdrop": "s1_02", "kicker": "NEGOCIACIÓN ESTRATÉGICA", "headline": "DI TU PRECIO Y CALLA", "subline": "Quien rompe el silencio primero casi siempre cede terreno.", "badge": "01 / 03", "accent": [70, 46, 18]},
-        {"backdrop": "s1_01", "kicker": "PRESIÓN DEL SILENCIO", "headline": "NO TE HAGAS DESCUENTOS SOLO", "subline": "Hablar por nervios tras dar una cifra destruye tu propio valor.", "badge": "02 / 03", "accent": [58, 32, 26]},
-        {"backdrop": "s1_04", "kicker": "POSTURA TRANQUILA", "headline": "SONRÍE Y ESPERA SU RESPUESTA", "subline": "El silencio cómodo comunica que sabes exactamente lo que vales.", "badge": "03 / 03", "accent": [20, 52, 76]}
+        {
+          "backdrop": "s1_02",
+          "kicker": "ERROR CARÍSIMO",
+          "headline": "DI TU PRECIO Y CALLA",
+          "subline": "Quien rompe el silencio primero casi siempre pierde.",
+          "badge": "01 / 04",
+          "accent": [
+            70,
+            46,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_01",
+          "kicker": "AUTO-SABOTAJE",
+          "headline": "NO TE HAGAS DESCUENTOS",
+          "subline": "Hablar por nervios derrumba tu valor percibido.",
+          "badge": "02 / 04",
+          "accent": [
+            58,
+            32,
+            26
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "REGLA DE HIERRO",
+          "headline": "SONRÍE Y ESPERA",
+          "subline": "Mantén la calma hasta que el otro responda.",
+          "badge": "03 / 04",
+          "accent": [
+            20,
+            52,
+            76
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "CONFIESA",
+          "headline": "¿BAJASTE TU PRECIO?",
+          "subline": "Responde SÍ o NUNCA abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        }
       ],
-      "script": "El error más caro al negociar un sueldo o cobrar por tu trabajo ocurre justo después de decir el número. Dices tu cifra, hay dos segundos de silencio, te entra ansiedad y añades rápidamente bueno, pero lo podemos negociar. Acabas de bajar tu propio valor sin que el otro dijera una sola palabra. En psicología de negociación hay una regla de oro: di tu cifra con voz tranquila, cierra la boca, mantén una expresión amable y espera. El silencio incómodo hace el trabajo por ti. ¿Alguna vez bajaste tu precio por nervios? Confiesa abajo.",
-      "youtube_title": "Di tu precio y CALLA: La regla de oro en cualquier negociación 💼 #Shorts",
+      "script": "Dices tu precio, pasan dos segundos de silencio, te pones nervioso y sueltas: 'bueno, lo podemos negociar'. Acabas de hacerte un descuento tú solo sin que el cliente abriera la boca. En negociación hay una regla de hierro: di tu cifra con voz firme, cierra la boca, mantén una sonrisa tranquila y espera. El silencio incómodo trabaja a tu favor. ¿Alguna vez bajaste tu precio solo por nervios?",
+      "youtube_title": "Di tu precio y CALLA: el error que te hace perder dinero 💼 #Shorts",
       "youtube_description": "Por qué romper el silencio después de dar tu cifra debilita tu negociación salarial o comercial.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #negociacion #dinero #comunicacion #Shorts",
-      "hashtags": ["#Shorts", "#psicologia", "#negociacion", "#comunicacion"],
-      "pinned_comment": "¿Te ha pasado alguna vez rebajar tu propio precio solo por llenar el silencio? 😅 Cuéntame abajo 👇"
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#negociacion",
+        "#comunicacion"
+      ],
+      "pinned_comment": "¿Alguna vez bajaste tu propio precio solo por llenar el silencio? Responde SÍ o NUNCA 👇",
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension"
+    },
+    {
+      "id": "short_24_efecto_anclaje",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s1_01",
+          "kicker": "TRAMPA MENTAL",
+          "headline": "EL PRECIO TACHADO MIENTE",
+          "subline": "Un número alto al inicio distorsiona tu juicio.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s4_02",
+          "kicker": "EFECTO ANCLAJE",
+          "headline": "LA PRIMERA CIFRA MANDA",
+          "subline": "Tu cerebro compara todo contra el primer dato.",
+          "badge": "02 / 04",
+          "accent": [
+            68,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "DEFENSA REAL",
+          "headline": "BORRA EL ANCLA",
+          "subline": "Pon tu propia cifra objetiva antes de negociar.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "TU EXPERIENCIA",
+          "headline": "¿CAÍSTE EN UNA OFERTA?",
+          "subline": "Cuéntame abajo en 3 palabras.",
+          "badge": "04 / 04",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        }
+      ],
+      "script": "Una camiseta de cincuenta euros te parece cara, hasta que ves tachado 'antes ciento veinte'. Tu cerebro acaba de caer en el efecto anclaje: la primera cifra que ves secuestra todo tu juicio posterior. Ocurre igual en sueldos, alquileres y ventas. Para defenderte hoy, ignora el precio tachado y pregunta: '¿pagaría esto si nunca hubiera visto el número anterior?' ¿Caíste alguna vez en una falsa oferta tachada?",
+      "youtube_title": "Cómo un solo número manipula tu cerebro al comprar (Anclaje) 🧠 #Shorts",
+      "youtube_description": "Cómo funciona el sesgo de anclaje en negociación y compras, y cómo neutralizarlo en segundos.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #negociacion #sesgoscognitivos #comunicacion #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#negociacion",
+        "#sesgos"
+      ],
+      "pinned_comment": "¿Alguna vez compraste algo solo por ver un gran descuento tachado? Confiesa abajo 👇"
+    },
+    {
+      "id": "short_25_etiquetado_emocional",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s4_02",
+          "kicker": "ERROR CLÁSICO",
+          "headline": "NUNCA DIGAS CÁLMATE",
+          "subline": "Invalida a la otra persona y multiplica la furia.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "TÉCNICA FBI",
+          "headline": "NOMBRA SU EMOCIÓN",
+          "subline": "Etiquetar lo que siente apaga la amígdala.",
+          "badge": "02 / 04",
+          "accent": [
+            72,
+            46,
+            16
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "FÓRMULA EXACTA",
+          "headline": "DI: PARECE QUE TE FRUSTRA",
+          "subline": "Dilo con calma y espera 3 segundos en silencio.",
+          "badge": "03 / 04",
+          "accent": [
+            20,
+            52,
+            74
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "RESPONDE",
+          "headline": "¿QUÉ FRASE TE ENFADA?",
+          "subline": "Escríbela abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            24,
+            46,
+            82
+          ]
+        }
+      ],
+      "script": "Si alguien te grita y le dices 'cálmate', se enfada el doble en un segundo. Los negociadores de crisis del FBI hacen justo lo contrario: etiquetado emocional. En vez de defenderte, nombra lo que siente empezando con: 'parece que esto te frustra muchísimo' y guarda silencio. Nombrar la emoción apaga la alarma de la amígdala y devuelve la lógica en segundos. ¿Qué frase te saca a ti de quicio cuando estás molesto?",
+      "youtube_title": "NUNCA digas 'cálmate': usa estas 4 palabras y desarma el enojo 🎯 #Shorts",
+      "youtube_description": "Aprende el etiquetado emocional (affect labeling) para desactivar discusiones tensas con empatía táctica.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #inteligenciaemocional #comunicacion #conflictos #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#inteligenciaemocional",
+        "#comunicacion"
+      ],
+      "pinned_comment": "¿Qué frase te molesta más escuchar cuando estás estresado? Te leo abajo 👇"
+    },
+    {
+      "id": "short_26_respiracion_fisiologica",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.07,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_reflexion",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_reflexion.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s4_01",
+          "kicker": "NEUROCIENCIA STANFORD",
+          "headline": "APAGA LA ANSIEDAD YA",
+          "subline": "Tu cuerpo necesita una señal física, no discursos.",
+          "badge": "01 / 04",
+          "accent": [
+            26,
+            38,
+            78
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "PASO 1",
+          "headline": "DOBLE INHALACIÓN NASAL",
+          "subline": "Inhala hondo y mete un pequeño sorbo extra de aire.",
+          "badge": "02 / 04",
+          "accent": [
+            20,
+            56,
+            70
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "PASO 2",
+          "headline": "EXHALA MUY DESPACIO",
+          "subline": "Activa el nervio vago y frena el pulso en 20 s.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            52,
+            68
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "HAZ 3 CICLOS",
+          "headline": "¿CÓMO TE SENTISTE?",
+          "subline": "Dímelo en 1 palabra abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            68,
+            46,
+            18
+          ]
+        }
+      ],
+      "script": "Cuando te da un pico de ansiedad, decirte 'tranquilo' no funciona porque tu cuerpo está en alarma. Stanford descubrió un botón físico inmediato: el suspiro fisiológico. Inhala hondo por la nariz, haz una segunda inhalación corta sin soltar para llenar los pulmones, y exhala muy lento por la boca. En tres ciclos activas el nervio vago y tu pulso cae en veinte segundos. ¿Lo probaste ahora mismo? Dime en una palabra cómo te sentiste.",
+      "youtube_title": "El botón físico de 20 segundos para apagar la ansiedad (Stanford) 🌿 #Shorts",
+      "youtube_description": "El suspiro fisiológico: la técnica respiratoria más rápida validada en laboratorio para reducir el estrés agudo.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #ansiedad #neurociencia #saludmental #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#ansiedad",
+        "#saludmental"
+      ],
+      "pinned_comment": "¿Lo probaste mientras veías el vídeo? Dime en 1 palabra cómo te sentiste 👇"
+    },
+    {
+      "id": "short_27_deja_decir_perdon",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s1_04",
+          "kicker": "ERROR INVISIBLE",
+          "headline": "DEJA DE PEDIR PERDÓN",
+          "subline": "Disculparte por existir destruye tu presencia.",
+          "badge": "01 / 04",
+          "accent": [
+            68,
+            42,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "CAMBIO DE MARCO",
+          "headline": "USA GRATITUD, NO CULPA",
+          "subline": "Valida al otro sin colocarte por debajo.",
+          "badge": "02 / 04",
+          "accent": [
+            22,
+            48,
+            88
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "FRASE EXACTA",
+          "headline": "GRACIAS POR ESPERARME",
+          "subline": "Guarda el perdón solo para faltas reales.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        },
+        {
+          "backdrop": "s1_01",
+          "kicker": "CONFIESA",
+          "headline": "¿DICES PERDÓN DE MÁS?",
+          "subline": "Responde SÍ o NO abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        }
+      ],
+      "script": "Pedir perdón por llegar dos minutos tarde o por preguntar te rebaja frente a cualquiera sin que lo notes. Disculparte en exceso entrena a los demás para verte siempre en culpa. Haz este cambio hoy mismo: reemplaza perdón por gratitud. En vez de 'perdón por tardar', di 'gracias por esperarme'. En vez de 'perdón por molestar', di 'gracias por tu tiempo'. ¿Eres de los que pide perdón por todo?",
+      "youtube_title": "Deja de decir 'perdón' por todo: usa ESTA palabra y gana respeto 💡 #Shorts",
+      "youtube_description": "Cómo reemplazar disculpas innecesarias por gratitud estratégica mejora tu presencia y autoestima.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #autoestima #comunicacion #respeto #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#comunicacion",
+        "#respeto"
+      ],
+      "pinned_comment": "¿Eres de los que pide perdón hasta cuando tropiezan contigo? Responde SÍ o NO 👇"
+    },
+    {
+      "id": "short_28_pies_lenguaje_corporal",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_revelacion.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s4_02",
+          "kicker": "LENGUAJE CORPORAL",
+          "headline": "LOS PIES NO MIENTEN",
+          "subline": "Fingimos sonrisas, pero olvidamos las piernas.",
+          "badge": "01 / 04",
+          "accent": [
+            24,
+            46,
+            82
+          ]
+        },
+        {
+          "backdrop": "s1_01",
+          "kicker": "SEÑAL DE ESCAPE",
+          "headline": "UN PIE A LA SALIDA",
+          "subline": "Aunque te sonrían, su cerebro ya quiere irse.",
+          "badge": "02 / 04",
+          "accent": [
+            72,
+            46,
+            16
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "INTERÉS GENUINO",
+          "headline": "TORSO Y PIES DE FRENTE",
+          "subline": "Alineación completa significa atención real.",
+          "badge": "03 / 04",
+          "accent": [
+            20,
+            52,
+            74
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "PREGUNTA",
+          "headline": "¿QUÉ MIRAS TÚ PRIMERO?",
+          "subline": "Ojos, manos o pies. Responde abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            56,
+            70
+          ]
+        }
+      ],
+      "script": "Puedes fingir una sonrisa perfecta, pero tus pies te delatan en tres segundos. Los exagentes del FBI miran los pies antes que la cara porque casi nadie los controla conscientemente. Si alguien gira el torso hacia ti pero un pie apunta hacia la salida, su cerebro ya decidió marcharse. Cuando ambos pies y hombros apuntan directo hacia ti, hay interés real. ¿Qué señal corporal miras tú primero?",
+      "youtube_title": "La cara miente, los PIES no: señal del FBI para saber si quieren irse 👀 #Shorts",
+      "youtube_description": "Lectura ética del lenguaje corporal: por qué los pies revelan la intención real mejor que el rostro.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #lenguajecorporal #comunicacion #habilidadessociales #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#lenguajecorporal",
+        "#comunicacion"
+      ],
+      "pinned_comment": "¿En qué te fijas tú primero al hablar con alguien: ojos, manos o pies? 👇"
+    },
+    {
+      "id": "short_29_efecto_pigmalion",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_tension.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s1_03",
+          "kicker": "EFECTO PIGMALIÓN",
+          "headline": "TU ENTORNO TE MOLDEA",
+          "subline": "Te conviertes en lo que esperan de ti.",
+          "badge": "01 / 04",
+          "accent": [
+            22,
+            48,
+            88
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "EXPERIMENTO REAL",
+          "headline": "NIÑOS AL AZAR SUBIERON CI",
+          "subline": "Solo cambió la expectativa de sus profesores.",
+          "badge": "02 / 04",
+          "accent": [
+            68,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "DECISIÓN CLAVE",
+          "headline": "ELIGE QUIÉN TE RODEA",
+          "subline": "Rodearte de conformistas apaga tu potencial.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        },
+        {
+          "backdrop": "s1_01",
+          "kicker": "HONESTO",
+          "headline": "¿TE EMPUJAN O TE FRENAN?",
+          "subline": "Responde en 1 palabra abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        }
+      ],
+      "script": "La gente que te rodea cambia tu inteligencia real más de lo que imaginas. En el experimento Pigmalión, eligieron niños al azar y mintieron a sus profesores diciendo que eran superdotados. Ocho meses después, esos niños dispararon de verdad su coeficiente intelectual porque los trataron con paciencia y retos altos. Nos convertimos en la expectativa de nuestro círculo cercano. Pregunta honesta: ¿tu entorno te empuja o te frena?",
+      "youtube_title": "Tu entorno te hace BRILLAR o te encoge (Efecto Pigmalión) ⚡ #Shorts",
+      "youtube_description": "El famoso experimento de Rosenthal y Jacobson (1968) sobre profecías autocumplidas en educación y liderazgo.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #liderazgo #crecimientopersonal #educacion #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#liderazgo",
+        "#crecimientopersonal"
+      ],
+      "pinned_comment": "Pregunta honesta: ¿las personas que te rodean hoy te empujan o te frenan? 👇"
+    },
+    {
+      "id": "short_30_regla_10_10_10",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.07,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_nocturno",
+      "bgm": "/home/leonardo/ShortsStudio/assets/bgm/psico_nocturno.mp3",
+      "bgm_volume": 0.1,
+      "cards": [
+        {
+          "backdrop": "s4_01",
+          "kicker": "FRENA EL IMPULSO",
+          "headline": "NO RESPONDAS EN CALIENTE",
+          "subline": "El pánico de hoy oculta lo que importa mañana.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "REGLA 10-10-10",
+          "headline": "10 MIN · 10 MESES · 10 AÑOS",
+          "subline": "Haz zoom temporal antes de actuar.",
+          "badge": "02 / 04",
+          "accent": [
+            20,
+            56,
+            70
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "CLARIDAD EN 30 S",
+          "headline": "ELIGE CON TU YO FUTURO",
+          "subline": "Separa el drama momentáneo de lo decisivo.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            52,
+            68
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "CUÉNTAME",
+          "headline": "¿QUÉ DECISIÓN POSPONES?",
+          "subline": "Escríbela abajo sin filtros.",
+          "badge": "04 / 04",
+          "accent": [
+            26,
+            38,
+            78
+          ]
+        }
+      ],
+      "script": "Un mensaje enviado en caliente puede destruir en diez segundos lo que construiste en años. Cuando te invade la rabia o el miedo, tu cerebro solo ve el instante presente. Frena y aplica la regla diez, diez, diez: ¿cómo me sentiré en diez minutos?, ¿en diez meses?, ¿importará en diez años? Ese zoom temporal apaga el impulso y te deja decidir desde tu mejor versión. ¿Qué decisión difícil estás posponiendo hoy?",
+      "youtube_title": "Antes de responder en caliente usa la Regla 10-10-10 🌙 #Shorts",
+      "youtube_description": "Cómo aplicar la regla psicológica 10-10-10 para superar impulsos y decidir con claridad mental.\n\nPor Hollman Leonardo (Psicología y Pedagogía).\n\n#psicologia #decisiones #claridadmental #habitos #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#decisiones",
+        "#habitos"
+      ],
+      "pinned_comment": "¿Qué decisión difícil llevas posponiendo esta semana? Te leo abajo 👇"
+    },
+    {
+      "id": "short_31_odiseo_sirenas_enfoque",
+      "format": "short",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_revelacion",
+      "youtube_title": "El truco de ODISEO contra las sirenas para destruir las distracciones ⚡ #Shorts",
+      "youtube_description": "Por qué la fuerza de voluntad falla y cómo el diseño de entorno de Odiseo vence al móvil.\n\n#psicologia #mitologia #productividad #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#mitologia",
+        "#enfoque"
+      ],
+      "script": "Odiseo sabía que el canto de las sirenas volvía loco a cualquiera, así que no confió en su fuerza de voluntad: se ató al mástil y tapó los oídos de su tripulación con cera. En psicología conductual esto se llama pacto de Ulises. Tu fuerza de voluntad se agota al final del día, pero tu entorno gana siempre. No intentes resistir al móvil encima de la mesa: déjalo en otra habitación antes de empezar. ¿Qué sirena te roba más tiempo hoy: el móvil o las dudas?",
+      "cards": [
+        {
+          "backdrop": "s1_01",
+          "kicker": "PARÁBOLA DE ODISEO",
+          "headline": "ÁTATE AL MÁSTIL",
+          "subline": "Hasta un héroe griego sabía que la voluntad falla.",
+          "badge": "01 / 04",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        },
+        {
+          "backdrop": "s1_02",
+          "kicker": "PACTO DE ULISES",
+          "headline": "EL ENTORNO SIEMPRE GANA",
+          "subline": "Resistir tentaciones visibles consume toda tu energía.",
+          "badge": "02 / 04",
+          "accent": [
+            70,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "APLÍCALO HOY",
+          "headline": "SACA EL MÓVIL DEL CUARTO",
+          "subline": "Elimina la fricción antes de empezar a trabajar.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "RESPONDE",
+          "headline": "¿CUÁL ES TU SIRENA?",
+          "subline": "Dime en 1 palabra qué te distrae más.",
+          "badge": "04 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        }
+      ],
+      "pinned_comment": "¿Qué 'sirena' te roba más enfoque hoy: móvil, redes o perfeccionismo? Dilo en 1 palabra 👇"
+    },
+    {
+      "id": "short_32_sisifo_burnout",
+      "format": "short",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_reflexion",
+      "youtube_title": "La maldición de SÍSIFO: por qué trabajas sin parar y no avanzas 🪨 #Shorts",
+      "youtube_description": "Qué nos enseña el mito de Sísifo sobre el agotamiento mental y el falso progreso.\n\n#psicologia #mitologia #ansiedad #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#mitologia",
+        "#claridad"
+      ],
+      "script": "Los dioses condenaron a Sísifo a empujar una roca enorme montaña arriba solo para verla caer cada noche y repetir lo mismo eternamente. Hoy miles de personas viven esa misma maldición: agendas llenas, cero avances reales y agotamiento crónico. En psicología se llama trampa del movimiento sin dirección: confundes estar ocupado con avanzar. Cada mañana elige una sola roca que sí cambie tu año y termina esa antes de abrir mensajes. ¿Hoy estás avanzando o solo empujando la misma piedra?",
+      "cards": [
+        {
+          "backdrop": "s4_01",
+          "kicker": "MITO DE SÍSIFO",
+          "headline": "OCUPADO NO ES AVANZAR",
+          "subline": "Empujar la misma roca cada día destruye tu mente.",
+          "badge": "01 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "AGOTAMIENTO CRÓNICO",
+          "headline": "MOVIMIENTO SIN RUMBO",
+          "subline": "Responder mil urgencias te deja vacío al anochecer.",
+          "badge": "02 / 04",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "REGLA MATUTINA",
+          "headline": "UNA SOLA TAREA CLAVE",
+          "subline": "Termina lo decisivo antes de abrir redes o correo.",
+          "badge": "03 / 04",
+          "accent": [
+            18,
+            56,
+            70
+          ]
+        },
+        {
+          "backdrop": "s1_04",
+          "kicker": "HONESTO",
+          "headline": "¿AVANZAS O REPITES?",
+          "subline": "Cuéntame abajo en 1 palabra.",
+          "badge": "04 / 04",
+          "accent": [
+            68,
+            46,
+            18
+          ]
+        }
+      ],
+      "pinned_comment": "Siendo 100% honesto: ¿esta semana avanzaste o solo empujaste la misma piedra? 👇"
+    },
+    {
+      "id": "short_33_icaro_ego",
+      "format": "short",
+      "status": "pending",
+      "lang": "es",
+      "voice": "M2",
+      "speed": 1.08,
+      "motion_mode": "kinetic",
+      "bgm_mood": "psico_tension",
+      "youtube_title": "El error de ÍCARO que arruina a la gente justo cuando empieza a ganar 🔥 #Shorts",
+      "youtube_description": "El mito de Ícaro y el sesgo de exceso de confianza tras tus primeras victorias.\n\n#psicologia #mitologia #estrategia #Shorts",
+      "hashtags": [
+        "#Shorts",
+        "#psicologia",
+        "#mitologia",
+        "#exito"
+      ],
+      "script": "Ícaro no cayó porque sus alas fueran malas: cayó porque empezó a volar tan bien que dejó de escuchar advertencias y subió directo al sol. En psicología se llama sesgo de sobreconfianza post-victoria. Tu momento más peligroso nunca es cuando fracasas, sino justo después de tres aciertos seguidos: bajas la guardia, ignoras datos y arriesgas de más. Cuando todo te salga bien, audita tus decisiones el doble, no la mitad. ¿Te ha pasado confiarte de más justo cuando ibas ganando?",
+      "cards": [
+        {
+          "backdrop": "s1_02",
+          "kicker": "PARÁBOLA DE ÍCARO",
+          "headline": "GANAR TE VUELVE CIEGO",
+          "subline": "El éxito rápido suele apagar tu sentido de alerta.",
+          "badge": "01 / 04",
+          "accent": [
+            70,
+            44,
+            18
+          ]
+        },
+        {
+          "backdrop": "s1_01",
+          "kicker": "SESGO DE EGO",
+          "headline": "PELIGRO TRAS 3 VICTORIAS",
+          "subline": "Cuando todo sale bien dejas de revisar tus riesgos.",
+          "badge": "02 / 04",
+          "accent": [
+            58,
+            34,
+            24
+          ]
+        },
+        {
+          "backdrop": "s1_03",
+          "kicker": "DISCIPLINA FRÍA",
+          "headline": "AUDITA EL DOBLE AL GANAR",
+          "subline": "Mantén la humildad técnica en tu mejor racha.",
+          "badge": "03 / 04",
+          "accent": [
+            22,
+            48,
+            86
+          ]
+        },
+        {
+          "backdrop": "s4_03",
+          "kicker": "CONFIESA",
+          "headline": "¿TE PASÓ ALGUNA VEZ?",
+          "subline": "Responde SÍ o NUNCA abajo.",
+          "badge": "04 / 04",
+          "accent": [
+            18,
+            56,
+            72
+          ]
+        }
+      ],
+      "pinned_comment": "¿Alguna vez te confiaste de más justo cuando ibas ganando? Responde SÍ o NUNCA 👇"
     }
   ]
 }

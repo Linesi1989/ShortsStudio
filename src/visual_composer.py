@@ -105,27 +105,50 @@ def compose_short(
     work_dir: Path | None = None,
     width: int = WIDTH,
     height: int = HEIGHT,
+    motion_cards: list[dict] | None = None,
 ) -> dict:
     """Compose complete vertical (1080x1920) or horizontal (1920x1080) MP4 with motion, BGM & subs."""
-    if not scene_images:
-        raise ValueError("Se requiere al menos 1 imagen de escena.")
+    n_scenes = len(motion_cards) if motion_cards else len(scene_images)
+    if n_scenes == 0:
+        raise ValueError("Se requiere al menos 1 imagen o tarjeta animada de escena.")
     tmp = work_dir or out_mp4.parent / "_build"
     tmp.mkdir(parents=True, exist_ok=True)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
 
-    fade_sec = 0.35 if len(scene_images) > 1 else 0.0
+    fade_sec = 0.30 if n_scenes > 1 else 0.0
     total_target = voice_duration + 0.55
     # Account for xfade overlap so final visual length matches audio + 0.55s outro
-    per_scene = (total_target + fade_sec * (len(scene_images) - 1)) / len(scene_images)
+    per_scene = (total_target + fade_sec * (n_scenes - 1)) / n_scenes
     per_scene = max(2.2, per_scene)
 
     clips: list[Path] = []
     durs: list[float] = []
-    for idx, img in enumerate(scene_images):
-        clip_p = tmp / f"scene_{idx:02d}.mp4"
-        _render_scene_clip(img, clip_p, per_scene, idx, width=width, height=height)
-        clips.append(clip_p)
-        durs.append(per_scene)
+    if motion_cards:
+        import motion_renderer
+        for idx, card in enumerate(motion_cards):
+            clip_p = tmp / f"scene_{idx:02d}.mp4"
+            motion_renderer.render_kinetic_card_clip(
+                clip_p,
+                backdrop_path=Path(card["backdrop_path"]),
+                kicker=str(card.get("kicker") or ""),
+                headline=str(card.get("headline") or ""),
+                subline=str(card.get("subline") or ""),
+                badge=str(card.get("badge") or ""),
+                duration=per_scene,
+                scene_idx=idx,
+                width=width,
+                height=height,
+                accent=tuple(card.get("accent") or (24, 52, 86)),
+                theme=str(card.get("theme") or "dark_gold"),
+            )
+            clips.append(clip_p)
+            durs.append(per_scene)
+    else:
+        for idx, img in enumerate(scene_images):
+            clip_p = tmp / f"scene_{idx:02d}.mp4"
+            _render_scene_clip(img, clip_p, per_scene, idx, width=width, height=height)
+            clips.append(clip_p)
+            durs.append(per_scene)
 
     joined = tmp / "visual_joined.mp4"
     _concat_with_xfade(clips, durs, joined, fade_sec=fade_sec)
@@ -136,7 +159,7 @@ def compose_short(
         fc = (
             f"[0:v]ass='{ass_esc}'[vfinal];"
             f"[2:a]volume={bgm_volume:.3f},afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_st:.2f}:d=1.2[bgm];"
-            "[1:a][bgm]amix=inputs=2:duration=first:dropout_transition=2,alimiter=limit=0.95[afinal]"
+            "[1:a][bgm]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[afinal]"
         )
         cmd = [
             "ffmpeg", "-y", "-loglevel", "error", "-threads", "4",
